@@ -1,5 +1,3 @@
 ## Proyecto 34
-### Entrevista 1: [Enlace](https://mega.nz/#!p9FyiDAa!TCa92hcuyiScVr3fMwEQH0x9hemoaMsQQOEcXp3sy_k)
-### SRS: [Enlace](https://mega.nz/#!t1cWAJYY!JSjtqkNjT_LXgjLoy-pwabtpS1DTdyPTfTxZvUgKIvU)
+Entrevista y SRS: [Enlace MEGA](https://mega.nz/#F!VotXgYRT!JvFRmnJ-k2jDG7r5TjvYRQ) [Enlace OneDrive](https://onedrive.live.com/redir?resid=29A98E3121B5ED1E!265&authkey=!AMCWT5yvUIbwYnM&ithint=folder%2cdoc)
 
-Mirror OneDrive: [Enlace](https://onedrive.live.com/redir?resid=29A98E3121B5ED1E!265&authkey=!AMCWT5yvUIbwYnM&ithint=folder%2cdoc)
