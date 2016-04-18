@@ -1,1 +1,1 @@
-### Modelo entidad relacion: 
+### Modelo entidad-relacion: [Enlace OneDrive](https://onedrive.live.com/redir?resid=29A98E3121B5ED1E!273&authkey=!ADBGZzWwMKhGSVM&ithint=file%2cpdf)
