@@ -1,1 +1,1 @@
-PGP 1.0 https://drive.google.com/open?id=0BwSF_CDCyCwMNGJNZGFvU2lfN3M
+PGP 1.0 [Plan de Gestión de Proyecto](https://onedrive.live.com/redir?resid=29A98E3121B5ED1E!274&authkey=!AAb4RomH4BlnWfs&ithint=file%2cdoc)
